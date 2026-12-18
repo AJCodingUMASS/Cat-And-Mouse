@@ -1,6 +1,6 @@
 # Cat-And-Mouse-H335
 
-This project presents a dual-microcontroller robotic system designed for autonomous target tracking. An **ESP32-S3** camera module captures visual data and runs a custom Core-Halo co-occurrence algorithm to detect a green laser, while an **Arduino Nano 33 BLE** processes the tracking coordinates to manage differential-drive locomotion through an **L293D** motor driver.
+This project presents a dual-microcontroller robotic system designed for autonomous target tracking. An **ESP32-S3** camera module captures visual data and runs a custom Core-Halo co-occurrence algorithm to detect a green laser, while an **Arduino Nano 33 BLE** processes the tracking coordinates to manage differential-drive locomotion through an **L293D** motor driver (Built with a team of 2).
 
 ---
 
